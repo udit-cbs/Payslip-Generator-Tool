@@ -1,0 +1,6 @@
+{
+  "name": "Payslip Generator Tool",
+  "description": "Generate professional payslips with PDF export, matching specific corporate formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["PDF Generation", "Corporate Branding"]
+}
